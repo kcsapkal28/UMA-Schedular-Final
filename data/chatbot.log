@@ -1,0 +1,1370 @@
+2025-11-24 11:16:52,553 [BOT] INFO: ======================================================================
+2025-11-24 11:16:52,553 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:16:52,553 [BOT] INFO: ======================================================================
+2025-11-24 11:16:52,553 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:16:52,585 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:16:52,585 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:16:52,864 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:16:52,864 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:16:52,864 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:16:52,865 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:16:52,865 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:16:52,865 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:16:52,865 [BOT] WARNING: ⚠️  Gemini not installed - using fallback keyword routing
+2025-11-24 11:18:09,505 [BOT] INFO: ======================================================================
+2025-11-24 11:18:09,505 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:18:09,505 [BOT] INFO: ======================================================================
+2025-11-24 11:18:09,505 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:18:09,539 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:18:09,540 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:18:09,818 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:18:09,818 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:18:09,818 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:18:09,819 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:18:09,819 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:18:09,820 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:18:09,820 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:18:10,442 [BOT] INFO: ======================================================================
+2025-11-24 11:18:10,442 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:18:10,442 [BOT] INFO: ======================================================================
+2025-11-24 11:18:10,442 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:18:10,469 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:18:10,469 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:18:10,747 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:18:10,748 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:18:10,748 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:18:10,748 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:18:10,749 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:18:10,749 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:18:10,749 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:21:46,715 [BOT] INFO: 
+======================================================================
+2025-11-24 11:21:46,716 [BOT] INFO: 📩 User Query: Hii
+2025-11-24 11:21:46,716 [BOT] INFO: ======================================================================
+2025-11-24 11:21:46,716 [BOT] DEBUG: Using keyword-based fallback routing (Gemini unavailable)
+2025-11-24 11:21:46,716 [BOT] DEBUG: Intent: greeting | Entities: {}
+2025-11-24 11:21:46,716 [BOT] INFO: ✅ Greeting detected
+2025-11-24 11:21:54,533 [BOT] INFO: 
+======================================================================
+2025-11-24 11:21:54,533 [BOT] INFO: 📩 User Query: Show conflicts
+2025-11-24 11:21:54,534 [BOT] INFO: ======================================================================
+2025-11-24 11:21:54,534 [BOT] DEBUG: Using keyword-based fallback routing (Gemini unavailable)
+2025-11-24 11:21:54,534 [BOT] DEBUG: Intent: conflict_report | Entities: {}
+2025-11-24 11:21:54,534 [BOT] INFO: 📋 Retrieving conflict report...
+2025-11-24 11:21:54,534 [BOT] INFO: 🔍 Analyzing conflicts in 7589 classes...
+2025-11-24 11:21:54,574 [BOT] INFO: ✅ Conflict analysis complete
+2025-11-24 11:21:54,575 [BOT] INFO: ✅ Response ready (no synthesis)
+2025-11-24 11:24:57,883 [BOT] INFO: ======================================================================
+2025-11-24 11:24:57,883 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:24:57,883 [BOT] INFO: ======================================================================
+2025-11-24 11:24:57,883 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:24:57,931 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:24:57,931 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:24:58,383 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:24:58,384 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:24:58,384 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:24:58,385 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:24:58,385 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:24:58,386 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:24:58,386 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:24:59,196 [BOT] INFO: ======================================================================
+2025-11-24 11:24:59,196 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:24:59,197 [BOT] INFO: ======================================================================
+2025-11-24 11:24:59,197 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:24:59,237 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:24:59,237 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:24:59,685 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:24:59,685 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:24:59,686 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:24:59,686 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:24:59,686 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:24:59,687 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:24:59,687 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:26:09,099 [BOT] INFO: ======================================================================
+2025-11-24 11:26:09,099 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:26:09,099 [BOT] INFO: ======================================================================
+2025-11-24 11:26:09,099 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:26:09,141 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:26:09,141 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:26:09,585 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:26:09,585 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:26:09,585 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:26:09,586 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:26:09,586 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:26:09,587 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:26:09,587 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:28:42,237 [BOT] INFO: ======================================================================
+2025-11-24 11:28:42,238 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:28:42,238 [BOT] INFO: ======================================================================
+2025-11-24 11:28:42,238 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:28:42,278 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:28:42,278 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:28:42,727 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:28:42,728 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:28:42,728 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:28:42,728 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:28:42,729 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:28:42,729 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:28:42,730 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:28:44,798 [BOT] INFO: ======================================================================
+2025-11-24 11:28:44,798 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:28:44,798 [BOT] INFO: ======================================================================
+2025-11-24 11:28:44,799 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:28:44,837 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:28:44,837 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:28:45,298 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:28:45,298 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:28:45,298 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:28:45,299 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:28:45,299 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:28:45,300 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:28:45,300 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:28:47,542 [BOT] INFO: ======================================================================
+2025-11-24 11:28:47,542 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:28:47,543 [BOT] INFO: ======================================================================
+2025-11-24 11:28:47,543 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:28:47,581 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:28:47,582 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:28:48,029 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:28:48,030 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:28:48,030 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:28:48,030 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:28:48,031 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:28:48,032 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:28:48,032 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:33:18,966 [BOT] INFO: ======================================================================
+2025-11-24 11:33:18,966 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:33:18,967 [BOT] INFO: ======================================================================
+2025-11-24 11:33:18,967 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:33:19,015 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:33:19,016 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:33:19,463 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:33:19,464 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:33:19,464 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:33:19,464 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:33:19,465 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:33:19,466 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:33:19,466 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:33:20,412 [BOT] INFO: ======================================================================
+2025-11-24 11:33:20,412 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:33:20,412 [BOT] INFO: ======================================================================
+2025-11-24 11:33:20,412 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:33:20,451 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:33:20,452 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:33:20,914 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:33:20,915 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:33:20,915 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:33:20,915 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:33:20,916 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:33:20,916 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:33:20,916 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:33:48,021 [BOT] INFO: 
+======================================================================
+2025-11-24 11:33:48,022 [BOT] INFO: 📩 User Query: Give me analysis report for kelly
+2025-11-24 11:33:48,022 [BOT] INFO: ======================================================================
+2025-11-24 11:33:48,022 [BOT] DEBUG: 🧠 Routing query with Gemini...
+2025-11-24 11:33:53,508 [BOT] DEBUG: ✅ JSON parsed successfully on attempt 1
+2025-11-24 11:33:53,509 [BOT] INFO: ✅ Intent: lookup | Entities: ['day', 'time', 'room', 'room_type', 'course', 'teacher']
+2025-11-24 11:33:53,509 [BOT] DEBUG: Intent: lookup | Entities: {'day': None, 'time': None, 'room': None, 'room_type': None, 'course': None, 'teacher': 'kelly'}
+2025-11-24 11:33:53,509 [BOT] INFO: 🔍 Performing lookup...
+2025-11-24 11:33:53,510 [BOT] DEBUG: 🔍 Executing lookup tool...
+2025-11-24 11:33:53,522 [BOT] INFO: ✅ Fuzzy matched 'kelly' → 'KELLY HERNÁNDEZ SÁNCHEZ' (score: 100.0%)
+2025-11-24 11:33:53,522 [BOT] INFO: ✅ Found 269 classes
+2025-11-24 11:33:53,524 [BOT] DEBUG: 🎯 Synthesizing with Gemini...
+2025-11-24 11:34:01,127 [BOT] INFO: ✅ Response synthesized by Gemini
+2025-11-24 11:34:37,154 [BOT] INFO: 🔄 Reloading schedule data...
+2025-11-24 11:34:37,155 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:34:37,193 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:34:37,193 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:34:37,667 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:34:37,667 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:34:37,668 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:34:37,668 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:34:37,669 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:34:37,670 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:39:06,112 [BOT] INFO: ======================================================================
+2025-11-24 11:39:06,113 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:39:06,113 [BOT] INFO: ======================================================================
+2025-11-24 11:39:06,113 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:39:06,175 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:39:06,175 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:39:06,690 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:39:06,690 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:39:06,690 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:39:06,691 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:39:06,691 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:39:06,692 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:39:06,692 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:39:12,057 [BOT] INFO: ======================================================================
+2025-11-24 11:39:12,057 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:39:12,057 [BOT] INFO: ======================================================================
+2025-11-24 11:39:12,057 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:39:12,096 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:39:12,096 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:39:12,543 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:39:12,544 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:39:12,544 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:39:12,544 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:39:12,545 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:39:12,546 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:39:12,546 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 11:43:51,698 [BOT] INFO: ======================================================================
+2025-11-24 11:43:51,698 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:43:51,698 [BOT] INFO: ======================================================================
+2025-11-24 11:43:51,698 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:43:51,744 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:43:51,744 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:43:52,212 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:43:52,213 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:43:52,213 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:43:52,214 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:43:52,214 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:43:52,215 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:43:52,215 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:44:09,143 [BOT] INFO: ======================================================================
+2025-11-24 11:44:09,144 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:44:09,144 [BOT] INFO: ======================================================================
+2025-11-24 11:44:09,144 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:44:09,188 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:44:09,188 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:44:09,635 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:44:09,635 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:44:09,635 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:44:09,636 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:44:09,636 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:44:09,637 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:44:09,637 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:45:43,705 [BOT] INFO: ======================================================================
+2025-11-24 11:45:43,705 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:45:43,705 [BOT] INFO: ======================================================================
+2025-11-24 11:45:43,705 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:45:43,749 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:45:43,749 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:45:44,188 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:45:44,188 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:45:44,188 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:45:44,189 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:45:44,189 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:45:44,190 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:45:44,190 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 11:45:44,994 [BOT] INFO: ======================================================================
+2025-11-24 11:45:44,995 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 11:45:44,995 [BOT] INFO: ======================================================================
+2025-11-24 11:45:44,995 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 11:45:45,034 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 11:45:45,034 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 11:45:45,482 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 11:45:45,483 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 11:45:45,483 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 11:45:45,484 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 11:45:45,484 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 11:45:45,485 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 11:45:45,485 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:47:28,648 [BOT] INFO: ======================================================================
+2025-11-24 22:47:28,648 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:47:28,648 [BOT] INFO: ======================================================================
+2025-11-24 22:47:28,649 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:47:28,714 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:47:28,714 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:47:29,573 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:47:29,574 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:47:29,574 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:47:29,574 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:47:29,575 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:47:29,576 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:47:29,576 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 22:47:32,986 [BOT] INFO: ======================================================================
+2025-11-24 22:47:32,986 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:47:32,987 [BOT] INFO: ======================================================================
+2025-11-24 22:47:32,987 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:47:33,058 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:47:33,058 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:47:34,051 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:47:34,052 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:47:34,052 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:47:34,052 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:47:34,053 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:47:34,053 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:47:34,054 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:48:21,551 [BOT] INFO: ======================================================================
+2025-11-24 22:48:21,551 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:48:21,551 [BOT] INFO: ======================================================================
+2025-11-24 22:48:21,551 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:48:21,637 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:48:21,638 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:48:22,788 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:48:22,789 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:48:22,789 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:48:22,789 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:48:22,790 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:48:22,791 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:48:22,791 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:48:32,677 [BOT] INFO: ======================================================================
+2025-11-24 22:48:32,677 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:48:32,677 [BOT] INFO: ======================================================================
+2025-11-24 22:48:32,677 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:48:32,745 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:48:32,745 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:48:34,080 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:48:34,081 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:48:34,081 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:48:34,082 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:48:34,083 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:48:34,084 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:48:34,084 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:48:45,114 [BOT] INFO: ======================================================================
+2025-11-24 22:48:45,114 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:48:45,114 [BOT] INFO: ======================================================================
+2025-11-24 22:48:45,114 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:48:45,194 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:48:45,195 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:48:46,300 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:48:46,300 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:48:46,300 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:48:46,301 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:48:46,302 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:48:46,303 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:48:46,303 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:49:02,679 [BOT] INFO: ======================================================================
+2025-11-24 22:49:02,680 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:49:02,680 [BOT] INFO: ======================================================================
+2025-11-24 22:49:02,680 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:49:02,745 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:49:02,745 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:49:03,871 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:49:03,871 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:49:03,871 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:49:03,872 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:49:03,873 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:49:03,874 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:49:03,875 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:49:23,204 [BOT] INFO: ======================================================================
+2025-11-24 22:49:23,205 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:49:23,205 [BOT] INFO: ======================================================================
+2025-11-24 22:49:23,205 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:49:23,287 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:49:23,287 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:49:24,347 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:49:24,348 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:49:24,348 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:49:24,349 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:49:24,349 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:49:24,350 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:49:24,350 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:49:59,150 [BOT] INFO: ======================================================================
+2025-11-24 22:49:59,150 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:49:59,150 [BOT] INFO: ======================================================================
+2025-11-24 22:49:59,150 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:49:59,236 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:49:59,237 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:50:00,355 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:50:00,356 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:50:00,356 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:50:00,358 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:50:00,359 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:50:00,361 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:50:00,361 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:50:04,822 [BOT] INFO: ======================================================================
+2025-11-24 22:50:04,822 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:50:04,822 [BOT] INFO: ======================================================================
+2025-11-24 22:50:04,822 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:50:04,916 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:50:04,916 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:50:05,996 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:50:05,997 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:50:05,997 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:50:05,998 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:50:05,999 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:50:06,000 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:50:06,000 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:50:10,253 [BOT] INFO: ======================================================================
+2025-11-24 22:50:10,253 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:50:10,253 [BOT] INFO: ======================================================================
+2025-11-24 22:50:10,253 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:50:10,318 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:50:10,318 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:50:11,355 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:50:11,356 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:50:11,356 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:50:11,357 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:50:11,358 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:50:11,359 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:50:11,359 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:50:19,118 [BOT] INFO: ======================================================================
+2025-11-24 22:50:19,118 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:50:19,118 [BOT] INFO: ======================================================================
+2025-11-24 22:50:19,118 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:50:19,187 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:50:19,187 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:50:20,021 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:50:20,021 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:50:20,021 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:50:20,022 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:50:20,023 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:50:20,023 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:50:20,024 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:50:45,460 [BOT] INFO: ======================================================================
+2025-11-24 22:50:45,460 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:50:45,460 [BOT] INFO: ======================================================================
+2025-11-24 22:50:45,461 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:50:45,538 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:50:45,538 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:50:46,499 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:50:46,500 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:50:46,500 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:50:46,501 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:50:46,501 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:50:46,502 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:50:46,502 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:50:59,472 [BOT] INFO: 
+======================================================================
+2025-11-24 22:50:59,475 [BOT] INFO: 📩 User Query: hi
+2025-11-24 22:50:59,476 [BOT] INFO: ======================================================================
+2025-11-24 22:50:59,479 [BOT] DEBUG: 🧠 Routing query with Gemini...
+2025-11-24 22:51:01,627 [BOT] DEBUG: ✅ JSON parsed successfully on attempt 1
+2025-11-24 22:51:01,630 [BOT] INFO: ✅ Intent: greeting | Entities: ['day', 'time', 'room', 'room_type', 'course', 'teacher']
+2025-11-24 22:51:01,631 [BOT] DEBUG: Intent: greeting | Entities: {'day': None, 'time': None, 'room': None, 'room_type': None, 'course': None, 'teacher': None}
+2025-11-24 22:51:01,634 [BOT] INFO: ✅ Greeting detected
+2025-11-24 22:51:34,830 [BOT] INFO: 
+======================================================================
+2025-11-24 22:51:34,832 [BOT] INFO: 📩 User Query: kelly teaching analysis with counts
+2025-11-24 22:51:34,835 [BOT] INFO: ======================================================================
+2025-11-24 22:51:34,836 [BOT] DEBUG: 🧠 Routing query with Gemini...
+2025-11-24 22:51:38,989 [BOT] DEBUG: ✅ JSON parsed successfully on attempt 1
+2025-11-24 22:51:38,991 [BOT] INFO: ✅ Intent: stats | Entities: ['day', 'time', 'room', 'room_type', 'course', 'teacher']
+2025-11-24 22:51:38,993 [BOT] DEBUG: Intent: stats | Entities: {'day': None, 'time': None, 'room': None, 'room_type': None, 'course': 'analysis', 'teacher': 'kelly'}
+2025-11-24 22:51:38,995 [BOT] INFO: 📊 Teacher detailed stats query detected
+2025-11-24 22:51:38,998 [BOT] DEBUG: 📊 Getting detailed stats for teacher: kelly
+2025-11-24 22:51:39,003 [BOT] INFO: ✅ Matched 'kelly' → 'KELLY HERNÁNDEZ SÁNCHEZ'
+2025-11-24 22:51:39,039 [BOT] INFO: ✅ Teacher stats: 269 classes, 0 conflicts
+2025-11-24 22:51:39,039 [BOT] DEBUG: 🎯 Synthesizing with Gemini...
+2025-11-24 22:51:41,255 [BOT] INFO: ✅ Response synthesized by Gemini
+2025-11-24 22:52:09,739 [BOT] INFO: ======================================================================
+2025-11-24 22:52:09,739 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:52:09,739 [BOT] INFO: ======================================================================
+2025-11-24 22:52:09,739 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:52:09,804 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:52:09,804 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:52:10,780 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:52:10,781 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:52:10,781 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:52:10,782 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:52:10,782 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:52:10,783 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:52:10,783 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:52:17,472 [BOT] INFO: ======================================================================
+2025-11-24 22:52:17,472 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:52:17,472 [BOT] INFO: ======================================================================
+2025-11-24 22:52:17,472 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:52:17,539 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:52:17,539 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:52:18,672 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:52:18,673 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:52:18,673 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:52:18,674 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:52:18,674 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:52:18,675 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:52:18,675 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 22:52:22,665 [BOT] INFO: ======================================================================
+2025-11-24 22:52:22,666 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 22:52:22,666 [BOT] INFO: ======================================================================
+2025-11-24 22:52:22,666 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 22:52:22,757 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 22:52:22,758 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 22:52:23,881 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 22:52:23,882 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 22:52:23,882 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 22:52:23,883 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 22:52:23,884 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 22:52:23,885 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 22:52:23,886 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:38:33,840 [BOT] INFO: ======================================================================
+2025-11-24 23:38:33,840 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:38:33,841 [BOT] INFO: ======================================================================
+2025-11-24 23:38:33,841 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:38:33,903 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:38:33,903 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:38:34,779 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:38:34,780 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:38:34,780 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:38:34,781 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:38:34,782 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:38:34,783 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:38:34,783 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-24 23:38:36,166 [BOT] INFO: ======================================================================
+2025-11-24 23:38:36,166 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:38:36,166 [BOT] INFO: ======================================================================
+2025-11-24 23:38:36,167 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:38:36,225 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:38:36,225 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:38:37,060 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:38:37,061 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:38:37,061 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:38:37,062 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:38:37,062 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:38:37,063 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:38:37,063 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:39:41,548 [BOT] INFO: ======================================================================
+2025-11-24 23:39:41,548 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:39:41,548 [BOT] INFO: ======================================================================
+2025-11-24 23:39:41,548 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:39:41,614 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:39:41,614 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:39:42,548 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:39:42,549 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:39:42,549 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:39:42,549 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:39:42,550 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:39:42,551 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:39:42,551 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:40:26,402 [BOT] INFO: ======================================================================
+2025-11-24 23:40:26,403 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:40:26,403 [BOT] INFO: ======================================================================
+2025-11-24 23:40:26,403 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:40:26,507 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:40:26,508 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:40:28,085 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:40:28,085 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:40:28,086 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:40:28,087 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:40:28,088 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:40:28,090 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:40:28,091 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:40:31,671 [BOT] INFO: ======================================================================
+2025-11-24 23:40:31,671 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:40:31,671 [BOT] INFO: ======================================================================
+2025-11-24 23:40:31,671 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:40:31,731 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:40:31,732 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:40:32,557 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:40:32,558 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:40:32,558 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:40:32,559 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:40:32,559 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:40:32,560 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:40:32,560 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:40:56,811 [BOT] INFO: ======================================================================
+2025-11-24 23:40:56,811 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:40:56,811 [BOT] INFO: ======================================================================
+2025-11-24 23:40:56,811 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:40:56,870 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:40:56,870 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:40:57,868 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:40:57,869 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:40:57,869 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:40:57,870 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:40:57,870 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:40:57,871 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:40:57,871 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:41:39,343 [BOT] INFO: ======================================================================
+2025-11-24 23:41:39,345 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:41:39,346 [BOT] INFO: ======================================================================
+2025-11-24 23:41:39,347 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:41:39,456 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:41:39,457 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:41:41,367 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:41:41,368 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:41:41,368 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:41:41,369 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:41:41,370 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:41:41,372 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:41:41,372 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:41:46,082 [BOT] INFO: ======================================================================
+2025-11-24 23:41:46,082 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:41:46,082 [BOT] INFO: ======================================================================
+2025-11-24 23:41:46,083 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:41:46,193 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:41:46,194 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:41:47,715 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:41:47,716 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:41:47,716 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:41:47,717 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:41:47,717 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:41:47,718 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:41:47,718 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:41:52,492 [BOT] INFO: ======================================================================
+2025-11-24 23:41:52,493 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:41:52,493 [BOT] INFO: ======================================================================
+2025-11-24 23:41:52,494 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:41:52,567 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:41:52,567 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:41:53,754 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:41:53,757 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:41:53,758 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:41:53,759 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:41:53,760 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:41:53,762 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:41:53,763 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:42:16,736 [BOT] INFO: ======================================================================
+2025-11-24 23:42:16,736 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:42:16,736 [BOT] INFO: ======================================================================
+2025-11-24 23:42:16,736 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:42:16,807 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:42:16,807 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:42:18,001 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:42:18,003 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:42:18,003 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:42:18,005 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:42:18,006 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:42:18,009 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:42:18,011 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:42:23,313 [BOT] INFO: ======================================================================
+2025-11-24 23:42:23,314 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:42:23,314 [BOT] INFO: ======================================================================
+2025-11-24 23:42:23,314 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:42:23,382 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:42:23,383 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:42:24,744 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:42:24,747 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:42:24,747 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:42:24,748 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:42:24,751 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:42:24,752 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:42:24,753 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:42:44,136 [BOT] INFO: ======================================================================
+2025-11-24 23:42:44,136 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:42:44,136 [BOT] INFO: ======================================================================
+2025-11-24 23:42:44,136 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:42:44,217 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:42:44,218 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:42:45,127 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:42:45,131 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:42:45,131 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:42:45,132 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:42:45,134 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:42:45,135 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:42:45,135 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:43:32,022 [BOT] DEBUG: 🔄 Updating record 6980 with payload: {'day_of_week': 'Monday', 'start_time': '08:00', 'room_id': '04-LB-02-SM', 'teacher_names': 'JUAN DIEGO UBILLUS BENITES'}
+2025-11-24 23:43:32,023 [BOT] WARNING: ⚠️  Record with session_id 6980 not found
+2025-11-24 23:43:59,006 [BOT] INFO: ======================================================================
+2025-11-24 23:43:59,006 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:43:59,006 [BOT] INFO: ======================================================================
+2025-11-24 23:43:59,006 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:43:59,065 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:43:59,065 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:44:00,246 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:44:00,249 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:44:00,249 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:44:00,250 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:44:00,252 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:44:00,253 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:44:00,254 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:44:05,218 [BOT] INFO: ======================================================================
+2025-11-24 23:44:05,218 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:44:05,219 [BOT] INFO: ======================================================================
+2025-11-24 23:44:05,219 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:44:05,279 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:44:05,279 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:44:06,099 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:44:06,100 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:44:06,100 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:44:06,101 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:44:06,101 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:44:06,102 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:44:06,102 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:44:25,914 [BOT] INFO: ======================================================================
+2025-11-24 23:44:25,914 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:44:25,914 [BOT] INFO: ======================================================================
+2025-11-24 23:44:25,914 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:44:25,981 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:44:25,981 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:44:27,259 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:44:27,260 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:44:27,261 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:44:27,262 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:44:27,263 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:44:27,264 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:44:27,265 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:44:37,263 [BOT] INFO: ======================================================================
+2025-11-24 23:44:37,264 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:44:37,264 [BOT] INFO: ======================================================================
+2025-11-24 23:44:37,264 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:44:37,329 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:44:37,329 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:44:38,277 [BOT] INFO: ✅ Indexes built: 119 teachers, 39 rooms, 275 courses
+2025-11-24 23:44:38,278 [BOT] INFO: ✅ Data Loaded: 7589 records
+2025-11-24 23:44:38,279 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:44:38,279 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:44:38,280 [BOT] DEBUG:    Unique rooms: 39
+2025-11-24 23:44:38,281 [BOT] DEBUG:    Unique teachers: 119
+2025-11-24 23:44:38,281 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:45:29,867 [BOT] INFO: ======================================================================
+2025-11-24 23:45:29,867 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:45:29,867 [BOT] INFO: ======================================================================
+2025-11-24 23:45:29,867 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:45:29,884 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:45:29,884 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:45:29,969 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:45:29,969 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:45:29,970 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:45:29,970 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:45:29,970 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:45:29,970 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:45:29,970 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:46:07,581 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Wednesday', 'start_time': '06:00'}
+2025-11-24 23:46:07,583 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:11,599 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Monday', 'start_time': '08:00'}
+2025-11-24 23:46:11,602 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:20,048 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Wednesday', 'start_time': '06:00'}
+2025-11-24 23:46:20,052 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:22,180 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Monday', 'start_time': '08:00'}
+2025-11-24 23:46:22,180 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:23,863 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Monday', 'start_time': '07:00'}
+2025-11-24 23:46:23,871 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:26,896 [BOT] DEBUG: 🔄 Updating record 284 with payload: {'day_of_week': 'Tuesday', 'start_time': '07:00'}
+2025-11-24 23:46:26,903 [BOT] WARNING: ⚠️  Record with session_id 284 not found
+2025-11-24 23:46:29,038 [BOT] DEBUG: 🔄 Updating record 486 with payload: {'day_of_week': 'Monday', 'start_time': '07:00'}
+2025-11-24 23:46:29,039 [BOT] WARNING: ⚠️  Record with session_id 486 not found
+2025-11-24 23:46:30,872 [BOT] DEBUG: 🔄 Updating record 486 with payload: {'day_of_week': 'Tuesday', 'start_time': '07:00'}
+2025-11-24 23:46:30,874 [BOT] WARNING: ⚠️  Record with session_id 486 not found
+2025-11-24 23:46:55,397 [BOT] INFO: ======================================================================
+2025-11-24 23:46:55,397 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:46:55,397 [BOT] INFO: ======================================================================
+2025-11-24 23:46:55,397 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:46:55,432 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:46:55,433 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:46:55,604 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:46:55,605 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:46:55,606 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:46:55,609 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:46:55,610 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:46:55,611 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:46:55,612 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:47:52,866 [BOT] INFO: ======================================================================
+2025-11-24 23:47:52,866 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:47:52,867 [BOT] INFO: ======================================================================
+2025-11-24 23:47:52,867 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:47:52,890 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:47:52,891 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:47:53,041 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:47:53,041 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:47:53,041 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:47:53,042 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:47:53,042 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:47:53,043 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:47:53,043 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:48:37,450 [BOT] INFO: ======================================================================
+2025-11-24 23:48:37,450 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:48:37,450 [BOT] INFO: ======================================================================
+2025-11-24 23:48:37,450 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:48:37,470 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:48:37,470 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:48:37,594 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:48:37,595 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:48:37,595 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:48:37,595 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:48:37,595 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:48:37,596 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:48:37,596 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:48:41,063 [BOT] INFO: ======================================================================
+2025-11-24 23:48:41,063 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:48:41,063 [BOT] INFO: ======================================================================
+2025-11-24 23:48:41,063 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:48:41,077 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:48:41,078 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:48:41,171 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:48:41,171 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:48:41,171 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:48:41,172 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:48:41,172 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:48:41,172 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:48:41,172 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:48:45,111 [BOT] INFO: ======================================================================
+2025-11-24 23:48:45,111 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:48:45,111 [BOT] INFO: ======================================================================
+2025-11-24 23:48:45,111 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:48:45,125 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:48:45,125 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:48:45,220 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:48:45,221 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:48:45,221 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:48:45,221 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:48:45,221 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:48:45,222 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:48:45,222 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:49:23,841 [BOT] INFO: ======================================================================
+2025-11-24 23:49:23,841 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:49:23,841 [BOT] INFO: ======================================================================
+2025-11-24 23:49:23,841 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:49:23,858 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:49:23,858 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:49:23,938 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:49:23,939 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:49:23,939 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:49:23,939 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:49:23,939 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:49:23,939 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:49:23,940 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:49:30,632 [BOT] INFO: ======================================================================
+2025-11-24 23:49:30,634 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:49:30,634 [BOT] INFO: ======================================================================
+2025-11-24 23:49:30,634 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:49:30,661 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:49:30,661 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:49:30,747 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:49:30,748 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:49:30,748 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:49:30,748 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:49:30,748 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:49:30,748 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:49:30,749 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:50:14,603 [BOT] INFO: ======================================================================
+2025-11-24 23:50:14,603 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:50:14,603 [BOT] INFO: ======================================================================
+2025-11-24 23:50:14,603 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:50:14,626 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:50:14,627 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:50:14,745 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:50:14,745 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:50:14,745 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:50:14,746 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:50:14,746 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:50:14,746 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:50:14,747 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:52:34,137 [BOT] INFO: ======================================================================
+2025-11-24 23:52:34,138 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:52:34,138 [BOT] INFO: ======================================================================
+2025-11-24 23:52:34,138 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:52:34,161 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:52:34,161 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:52:34,347 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:52:34,347 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:52:34,347 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:52:34,348 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:52:34,348 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:52:34,348 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:52:34,349 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:52:37,807 [BOT] INFO: ======================================================================
+2025-11-24 23:52:37,807 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:52:37,807 [BOT] INFO: ======================================================================
+2025-11-24 23:52:37,808 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:52:37,827 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:52:37,827 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:52:37,922 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:52:37,922 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:52:37,922 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:52:37,922 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:52:37,923 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:52:37,923 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:52:37,923 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:52:46,902 [BOT] INFO: ======================================================================
+2025-11-24 23:52:46,902 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:52:46,902 [BOT] INFO: ======================================================================
+2025-11-24 23:52:46,903 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:52:46,930 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:52:46,931 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:52:47,058 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:52:47,058 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:52:47,058 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:52:47,059 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:52:47,059 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:52:47,060 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:52:47,060 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:56:02,319 [BOT] INFO: ======================================================================
+2025-11-24 23:56:02,319 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:56:02,320 [BOT] INFO: ======================================================================
+2025-11-24 23:56:02,320 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:56:02,337 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:56:02,337 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:56:02,437 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:56:02,438 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:56:02,438 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:56:02,438 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:56:02,438 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:56:02,439 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:56:02,439 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:56:11,740 [BOT] INFO: ======================================================================
+2025-11-24 23:56:11,740 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:56:11,740 [BOT] INFO: ======================================================================
+2025-11-24 23:56:11,740 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:56:11,759 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:56:11,759 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:56:11,857 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:56:11,858 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:56:11,858 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:56:11,858 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:56:11,858 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:56:11,859 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:56:11,859 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:57:11,255 [BOT] INFO: ======================================================================
+2025-11-24 23:57:11,255 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:57:11,255 [BOT] INFO: ======================================================================
+2025-11-24 23:57:11,255 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:57:11,281 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:57:11,281 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:57:11,470 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:57:11,471 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:57:11,471 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:57:11,471 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:57:11,472 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:57:11,472 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:57:11,472 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:57:17,607 [BOT] INFO: ======================================================================
+2025-11-24 23:57:17,607 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:57:17,607 [BOT] INFO: ======================================================================
+2025-11-24 23:57:17,607 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:57:17,641 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:57:17,642 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:57:17,797 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:57:17,798 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:57:17,798 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:57:17,799 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:57:17,800 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:57:17,800 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:57:17,801 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:57:22,935 [BOT] INFO: ======================================================================
+2025-11-24 23:57:22,935 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:57:22,935 [BOT] INFO: ======================================================================
+2025-11-24 23:57:22,935 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:57:22,960 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:57:22,960 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:57:23,105 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:57:23,106 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:57:23,106 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:57:23,106 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:57:23,107 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:57:23,107 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:57:23,109 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:57:27,747 [BOT] INFO: ======================================================================
+2025-11-24 23:57:27,747 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:57:27,748 [BOT] INFO: ======================================================================
+2025-11-24 23:57:27,748 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:57:27,765 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:57:27,766 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:57:27,893 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:57:27,894 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:57:27,895 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:57:27,895 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:57:27,896 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:57:27,896 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:57:27,896 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:57:33,245 [BOT] INFO: ======================================================================
+2025-11-24 23:57:33,245 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:57:33,246 [BOT] INFO: ======================================================================
+2025-11-24 23:57:33,246 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:57:33,269 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:57:33,270 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:57:33,410 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:57:33,411 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:57:33,411 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:57:33,412 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:57:33,412 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:57:33,413 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:57:33,413 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-24 23:58:32,821 [BOT] INFO: ======================================================================
+2025-11-24 23:58:32,821 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-24 23:58:32,821 [BOT] INFO: ======================================================================
+2025-11-24 23:58:32,821 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-24 23:58:32,841 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-24 23:58:32,841 [BOT] DEBUG: Building lookup indexes...
+2025-11-24 23:58:32,937 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-24 23:58:32,937 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-24 23:58:32,937 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-24 23:58:32,937 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-24 23:58:32,938 [BOT] DEBUG:    Unique rooms: 24
+2025-11-24 23:58:32,938 [BOT] DEBUG:    Unique teachers: 55
+2025-11-24 23:58:32,938 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:00:27,000 [BOT] INFO: ======================================================================
+2025-11-25 00:00:27,000 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:00:27,000 [BOT] INFO: ======================================================================
+2025-11-25 00:00:27,000 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:00:27,017 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:00:27,017 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:00:27,118 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:00:27,118 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:00:27,118 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:00:27,119 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:00:27,119 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:00:27,119 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:00:27,120 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:00:42,655 [BOT] INFO: ======================================================================
+2025-11-25 00:00:42,655 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:00:42,655 [BOT] INFO: ======================================================================
+2025-11-25 00:00:42,655 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:00:42,694 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:00:42,694 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:00:42,858 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:00:42,859 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:00:42,859 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:00:42,860 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:00:42,861 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:00:42,861 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:00:42,862 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:00:50,587 [BOT] INFO: ======================================================================
+2025-11-25 00:00:50,587 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:00:50,588 [BOT] INFO: ======================================================================
+2025-11-25 00:00:50,588 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:00:50,603 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:00:50,603 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:00:50,727 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:00:50,728 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:00:50,728 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:00:50,729 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:00:50,729 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:00:50,729 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:00:50,729 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:01:13,207 [BOT] INFO: ======================================================================
+2025-11-25 00:01:13,208 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:01:13,208 [BOT] INFO: ======================================================================
+2025-11-25 00:01:13,208 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:01:13,233 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:01:13,234 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:01:13,413 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:01:13,414 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:01:13,415 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:01:13,416 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:01:13,416 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:01:13,417 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:01:13,417 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:01:22,758 [BOT] INFO: ======================================================================
+2025-11-25 00:01:22,758 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:01:22,759 [BOT] INFO: ======================================================================
+2025-11-25 00:01:22,759 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:01:22,793 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:01:22,794 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:01:22,923 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:01:22,923 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:01:22,923 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:01:22,924 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:01:22,924 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:01:22,924 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:01:22,924 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:01:33,055 [BOT] INFO: ======================================================================
+2025-11-25 00:01:33,055 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:01:33,056 [BOT] INFO: ======================================================================
+2025-11-25 00:01:33,056 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:01:33,075 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:01:33,075 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:01:33,190 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:01:33,190 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:01:33,190 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:01:33,191 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:01:33,191 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:01:33,192 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:01:33,192 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:02:05,789 [BOT] INFO: ======================================================================
+2025-11-25 00:02:05,790 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:02:05,790 [BOT] INFO: ======================================================================
+2025-11-25 00:02:05,790 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:02:05,822 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:02:05,823 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:02:05,976 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:02:05,976 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:02:05,976 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:02:05,977 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:02:05,977 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:02:05,977 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:02:05,977 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:02:22,101 [BOT] INFO: ======================================================================
+2025-11-25 00:02:22,101 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:02:22,102 [BOT] INFO: ======================================================================
+2025-11-25 00:02:22,102 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:02:22,156 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:02:22,157 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:02:22,335 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:02:22,336 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:02:22,337 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:02:22,338 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:02:22,338 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:02:22,339 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:02:22,339 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:02:26,549 [BOT] INFO: ======================================================================
+2025-11-25 00:02:26,549 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:02:26,550 [BOT] INFO: ======================================================================
+2025-11-25 00:02:26,550 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:02:26,570 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:02:26,571 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:02:26,742 [BOT] INFO: ✅ Indexes built: 55 teachers, 24 rooms, 106 courses
+2025-11-25 00:02:26,742 [BOT] INFO: ✅ Data Loaded: 671 records
+2025-11-25 00:02:26,743 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:02:26,744 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:02:26,744 [BOT] DEBUG:    Unique rooms: 24
+2025-11-25 00:02:26,745 [BOT] DEBUG:    Unique teachers: 55
+2025-11-25 00:02:26,745 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:02:53,908 [BOT] INFO: ======================================================================
+2025-11-25 00:02:53,908 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:02:53,909 [BOT] INFO: ======================================================================
+2025-11-25 00:02:53,909 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:02:53,974 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:02:53,974 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:02:54,833 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:02:54,833 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:02:54,834 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:02:54,834 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:02:54,835 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:02:54,836 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:02:54,836 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:03:02,601 [BOT] INFO: ======================================================================
+2025-11-25 00:03:02,602 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:02,602 [BOT] INFO: ======================================================================
+2025-11-25 00:03:02,602 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:02,707 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:02,708 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:04,169 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:04,170 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:04,170 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:04,171 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:04,171 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:04,172 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:04,172 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:03:08,625 [BOT] INFO: ======================================================================
+2025-11-25 00:03:08,625 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:08,625 [BOT] INFO: ======================================================================
+2025-11-25 00:03:08,626 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:08,709 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:08,710 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:10,048 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:10,049 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:10,050 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:10,051 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:10,051 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:10,052 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:10,053 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:03:15,396 [BOT] INFO: ======================================================================
+2025-11-25 00:03:15,396 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:15,396 [BOT] INFO: ======================================================================
+2025-11-25 00:03:15,396 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:15,487 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:15,487 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:16,463 [BOT] INFO: ======================================================================
+2025-11-25 00:03:16,463 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:16,463 [BOT] INFO: ======================================================================
+2025-11-25 00:03:16,464 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:16,576 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:16,577 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:16,985 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:16,986 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:16,986 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:16,987 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:16,987 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:16,988 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:16,988 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-25 00:03:18,082 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:18,082 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:18,082 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:18,083 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:18,084 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:18,085 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:18,085 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:03:33,247 [BOT] INFO: ======================================================================
+2025-11-25 00:03:33,247 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:33,247 [BOT] INFO: ======================================================================
+2025-11-25 00:03:33,247 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:33,315 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:33,315 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:34,287 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:34,288 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:34,288 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:34,288 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:34,289 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:34,290 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:34,291 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-25 00:03:35,763 [BOT] INFO: ======================================================================
+2025-11-25 00:03:35,763 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:03:35,763 [BOT] INFO: ======================================================================
+2025-11-25 00:03:35,763 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:03:35,836 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:03:35,837 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:03:36,728 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:03:36,729 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:03:36,729 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:03:36,730 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:03:36,730 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:03:36,731 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:03:36,732 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:03:59,918 [BOT] DEBUG: 🔄 Updating record 6939 with payload: {'day_of_week': 'Tuesday', 'start_time': '07:00'}
+2025-11-25 00:03:59,921 [BOT] WARNING: ⚠️  Record with session_id 6939 not found
+2025-11-25 00:04:08,406 [BOT] INFO: ======================================================================
+2025-11-25 00:04:08,406 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:04:08,406 [BOT] INFO: ======================================================================
+2025-11-25 00:04:08,406 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:04:08,471 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:04:08,472 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:04:09,298 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:04:09,299 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:04:09,299 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:04:09,299 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:04:09,300 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:04:09,301 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:04:09,301 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:04:59,983 [BOT] INFO: 
+======================================================================
+2025-11-25 00:04:59,985 [BOT] INFO: 📩 User Query: hi
+2025-11-25 00:04:59,988 [BOT] INFO: ======================================================================
+2025-11-25 00:04:59,989 [BOT] DEBUG: 🧠 Routing query with Gemini...
+2025-11-25 00:05:04,407 [BOT] DEBUG: ✅ JSON parsed successfully on attempt 1
+2025-11-25 00:05:04,408 [BOT] INFO: ✅ Intent: stats | Entities: ['day', 'time', 'room', 'room_type', 'course', 'teacher']
+2025-11-25 00:05:04,409 [BOT] DEBUG: Intent: stats | Entities: {'day': None, 'time': None, 'room': None, 'room_type': None, 'course': None, 'teacher': 'kelly'}
+2025-11-25 00:05:04,411 [BOT] INFO: 📊 Computing statistics...
+2025-11-25 00:05:04,439 [BOT] INFO: ✅ Stats computed: 7558 classes, 3431 assigned
+2025-11-25 00:05:04,440 [BOT] DEBUG: 🎯 Synthesizing with Gemini...
+2025-11-25 00:05:06,553 [BOT] INFO: ✅ Response synthesized by Gemini
+2025-11-25 00:05:35,573 [BOT] INFO: 
+======================================================================
+2025-11-25 00:05:35,574 [BOT] INFO: 📩 User Query: hi
+2025-11-25 00:05:35,574 [BOT] INFO: ======================================================================
+2025-11-25 00:05:35,575 [BOT] DEBUG: 🧠 Routing query with Gemini...
+2025-11-25 00:05:37,015 [BOT] DEBUG: ✅ JSON parsed successfully on attempt 1
+2025-11-25 00:05:37,015 [BOT] INFO: ✅ Intent: greeting | Entities: ['day', 'time', 'room', 'room_type', 'course', 'teacher']
+2025-11-25 00:05:37,016 [BOT] DEBUG: Intent: greeting | Entities: {'day': None, 'time': None, 'room': None, 'room_type': None, 'course': None, 'teacher': None}
+2025-11-25 00:05:37,016 [BOT] INFO: ✅ Greeting detected
+2025-11-25 00:07:30,746 [BOT] INFO: ======================================================================
+2025-11-25 00:07:30,746 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:07:30,746 [BOT] INFO: ======================================================================
+2025-11-25 00:07:30,746 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:07:30,807 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:07:30,807 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:07:31,866 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:07:31,867 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:07:31,867 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:07:31,868 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:07:31,868 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:07:31,869 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:07:31,869 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:07:40,765 [BOT] INFO: ======================================================================
+2025-11-25 00:07:40,766 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:07:40,766 [BOT] INFO: ======================================================================
+2025-11-25 00:07:40,766 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:07:40,834 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:07:40,834 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:07:41,790 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:07:41,814 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:07:41,815 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:07:41,818 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:07:41,821 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:07:41,824 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:07:41,825 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:08:20,731 [BOT] INFO: ======================================================================
+2025-11-25 00:08:20,731 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:08:20,731 [BOT] INFO: ======================================================================
+2025-11-25 00:08:20,731 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:08:20,821 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:08:20,822 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:08:22,231 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:08:22,233 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:08:22,233 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:08:22,234 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:08:22,235 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:08:22,236 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:08:22,237 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:08:25,380 [BOT] INFO: ======================================================================
+2025-11-25 00:08:25,380 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:08:25,380 [BOT] INFO: ======================================================================
+2025-11-25 00:08:25,380 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:08:25,465 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:08:25,465 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:08:26,432 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:08:26,434 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:08:26,434 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:08:26,435 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:08:26,436 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:08:26,437 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:08:26,437 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-25 00:08:33,382 [BOT] INFO: ======================================================================
+2025-11-25 00:08:33,382 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-25 00:08:33,383 [BOT] INFO: ======================================================================
+2025-11-25 00:08:33,383 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-25 00:08:33,476 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-25 00:08:33,476 [BOT] DEBUG: Building lookup indexes...
+2025-11-25 00:08:35,183 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-25 00:08:35,187 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-25 00:08:35,187 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-25 00:08:35,188 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-25 00:08:35,189 [BOT] DEBUG:    Unique rooms: 40
+2025-11-25 00:08:35,190 [BOT] DEBUG:    Unique teachers: 119
+2025-11-25 00:08:35,190 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-26 08:44:52,503 [BOT] INFO: ======================================================================
+2025-11-26 08:44:52,503 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 08:44:52,503 [BOT] INFO: ======================================================================
+2025-11-26 08:44:52,503 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 08:44:52,552 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-26 08:44:52,552 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 08:44:53,001 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 08:44:53,002 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 08:44:53,002 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 08:44:53,003 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 08:44:53,003 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 08:44:53,004 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 08:44:53,004 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-26 08:44:53,839 [BOT] INFO: ======================================================================
+2025-11-26 08:44:53,839 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 08:44:53,839 [BOT] INFO: ======================================================================
+2025-11-26 08:44:53,839 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 08:44:53,880 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-26 08:44:53,880 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 08:44:54,365 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 08:44:54,366 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 08:44:54,366 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 08:44:54,367 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 08:44:54,367 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 08:44:54,368 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 08:44:54,368 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-26 09:03:58,903 [BOT] INFO: ======================================================================
+2025-11-26 09:03:58,903 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 09:03:58,903 [BOT] INFO: ======================================================================
+2025-11-26 09:03:58,903 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 09:03:58,950 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-26 09:03:58,950 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 09:03:59,420 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 09:03:59,421 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 09:03:59,421 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 09:03:59,421 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 09:03:59,422 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 09:03:59,423 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 09:03:59,423 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-26 09:05:07,968 [BOT] INFO: ======================================================================
+2025-11-26 09:05:07,969 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 09:05:07,969 [BOT] INFO: ======================================================================
+2025-11-26 09:05:07,969 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 09:05:08,013 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-26 09:05:08,013 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 09:05:08,467 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 09:05:08,467 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 09:05:08,467 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 09:05:08,468 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 09:05:08,468 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 09:05:08,469 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 09:05:08,469 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing
+2025-11-26 09:05:09,302 [BOT] INFO: ======================================================================
+2025-11-26 09:05:09,303 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 09:05:09,303 [BOT] INFO: ======================================================================
+2025-11-26 09:05:09,303 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 09:05:09,342 [BOT] DEBUG: ✅ All time values parsed successfully
+2025-11-26 09:05:09,342 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 09:05:09,797 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 09:05:09,797 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 09:05:09,798 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 09:05:09,798 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 09:05:09,799 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 09:05:09,799 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 09:05:09,799 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-26 09:06:56,195 [BOT] DEBUG: 🔄 Updating record 7559 with payload: {'day_of_week': 'Monday', 'start_time': '20:00'}
+2025-11-26 09:06:56,196 [BOT] WARNING: ⚠️  Record with session_id 7559 not found
+2025-11-26 09:13:26,451 [BOT] INFO: ======================================================================
+2025-11-26 09:13:26,452 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 09:13:26,452 [BOT] INFO: ======================================================================
+2025-11-26 09:13:26,452 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 09:13:26,501 [BOT] WARNING: ⚠️  Time parsing failures: 0 start times, 1 end times
+2025-11-26 09:13:26,504 [BOT] INFO: Removed 1 rows with invalid times. 7558 valid records remain
+2025-11-26 09:13:26,504 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 09:13:27,003 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 09:13:27,003 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 09:13:27,004 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 09:13:27,004 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 09:13:27,005 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 09:13:27,005 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 09:13:27,005 [BOT] INFO: ✅ Brain (Gemini 2.5 Flash) Online - Router & Synthesizer Ready
+2025-11-26 09:25:12,247 [BOT] INFO: ======================================================================
+2025-11-26 09:25:12,247 [BOT] INFO: 🤖 ScheduleChatbot Initializing (Router & Tools Architecture)
+2025-11-26 09:25:12,247 [BOT] INFO: ======================================================================
+2025-11-26 09:25:12,247 [BOT] DEBUG: Loading schedule from: Output/final_schedule.csv
+2025-11-26 09:25:12,289 [BOT] WARNING: ⚠️  Time parsing failures: 0 start times, 1 end times
+2025-11-26 09:25:12,292 [BOT] INFO: Removed 1 rows with invalid times. 7558 valid records remain
+2025-11-26 09:25:12,292 [BOT] DEBUG: Building lookup indexes...
+2025-11-26 09:25:12,748 [BOT] INFO: ✅ Indexes built: 119 teachers, 40 rooms, 275 courses
+2025-11-26 09:25:12,749 [BOT] INFO: ✅ Data Loaded: 7558 records
+2025-11-26 09:25:12,749 [BOT] DEBUG:    Columns: ['session_id', 'n_codper', 'admission_entry', 'start_period', 'end_period', 'c_codesp', 'nomesp', 'n_ciclo']...
+2025-11-26 09:25:12,749 [BOT] DEBUG:    Days: ['Friday', 'Monday', 'Saturday', 'Thursday', 'Tuesday', 'Unassigned', 'Wednesday']
+2025-11-26 09:25:12,750 [BOT] DEBUG:    Unique rooms: 40
+2025-11-26 09:25:12,751 [BOT] DEBUG:    Unique teachers: 119
+2025-11-26 09:25:12,751 [BOT] WARNING: ⚠️  Gemini API key not provided - using fallback keyword routing

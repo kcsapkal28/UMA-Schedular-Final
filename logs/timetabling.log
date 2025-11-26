@@ -1,0 +1,46 @@
+2025-11-24 23:54:24,731 - WARNING -  * Debugger is active!
+2025-11-24 23:54:24,736 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:54:26,796 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/generativeai/client.py', reloading
+2025-11-24 23:54:26,814 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/IPython/__init__.py', reloading
+2025-11-24 23:54:26,832 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/IPython/display.py', reloading
+2025-11-24 23:54:26,839 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/IPython/core/display_functions.py', reloading
+2025-11-24 23:54:26,847 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/IPython/lib/display.py', reloading
+2025-11-24 23:54:26,868 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/IPython/core/display.py', reloading
+2025-11-24 23:54:26,908 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/ai/generativelanguage_v1beta/types/file.py', reloading
+2025-11-24 23:54:26,919 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/api_core/timeout.py', reloading
+2025-11-24 23:54:26,944 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/api_core/retry/__init__.py', reloading
+2025-11-24 23:54:26,954 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:26] "GET /viewer HTTP/1.1" 200 -
+2025-11-24 23:54:26,962 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/api_core/retry/retry_unary.py', reloading
+2025-11-24 23:54:26,990 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/api_core/retry/retry_base.py', reloading
+2025-11-24 23:54:26,999 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/google/generativeai/string_utils.py', reloading
+2025-11-24 23:54:27,178 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:27] "[36mGET /static/css/viewer.css HTTP/1.1[0m" 304 -
+2025-11-24 23:54:27,189 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:27] "[36mGET /static/js/viewer.js HTTP/1.1[0m" 304 -
+2025-11-24 23:54:29,974 - WARNING -  * Debugger is active!
+2025-11-24 23:54:29,977 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:54:31,537 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:54:33,463 - WARNING -  * Debugger is active!
+2025-11-24 23:54:33,465 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:54:49,527 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:49] "GET / HTTP/1.1" 200 -
+2025-11-24 23:54:49,609 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-24 23:54:49,611 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:49] "[36mGET /static/css/home.css HTTP/1.1[0m" 304 -
+2025-11-24 23:54:49,696 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:49] "GET /health HTTP/1.1" 200 -
+2025-11-24 23:54:49,699 - WARNING - Chatbot not initialized for health check
+2025-11-24 23:54:49,700 - INFO - 127.0.0.1 - - [24/Nov/2025 23:54:49] "[35m[1mGET /api/chatbot-health HTTP/1.1[0m" 500 -
+2025-11-24 23:55:01,687 - WARNING - Chatbot not initialized for health check
+2025-11-24 23:55:01,688 - INFO - 127.0.0.1 - - [24/Nov/2025 23:55:01] "[35m[1mGET /api/chatbot-health HTTP/1.1[0m" 500 -
+2025-11-24 23:55:01,769 - INFO - 127.0.0.1 - - [24/Nov/2025 23:55:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-24 23:55:32,213 - INFO -  * Detected change in '/usr/lib/python3.13/logging/__init__.py', reloading
+2025-11-24 23:55:35,449 - WARNING -  * Debugger is active!
+2025-11-24 23:55:35,452 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:55:42,359 - INFO - 127.0.0.1 - - [24/Nov/2025 23:55:42] "GET /viewer HTTP/1.1" 200 -
+2025-11-24 23:55:42,457 - INFO - 127.0.0.1 - - [24/Nov/2025 23:55:42] "[36mGET /static/css/viewer.css HTTP/1.1[0m" 304 -
+2025-11-24 23:55:42,464 - INFO - 127.0.0.1 - - [24/Nov/2025 23:55:42] "[36mGET /static/js/viewer.js HTTP/1.1[0m" 304 -
+2025-11-24 23:55:59,210 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,212 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,213 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,232 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,871 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,882 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,909 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,911 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:55:59,913 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading

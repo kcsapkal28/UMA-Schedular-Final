@@ -1,0 +1,51 @@
+2025-11-24 23:50:28,248 - WARNING -  * Debugger is active!
+2025-11-24 23:50:28,251 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:50:32,684 - INFO -  * Detected change in '/home/turtle_secure/Documents/uma_internship/flask-app/flask-app/scheduler_engine.py', reloading
+2025-11-24 23:50:34,845 - WARNING -  * Debugger is active!
+2025-11-24 23:50:34,847 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:51:01,865 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:01] "GET / HTTP/1.1" 200 -
+2025-11-24 23:51:01,948 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-11-24 23:51:01,952 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:01] "[36mGET /static/css/home.css HTTP/1.1[0m" 304 -
+2025-11-24 23:51:02,004 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:02] "GET /health HTTP/1.1" 200 -
+2025-11-24 23:51:02,007 - WARNING - Chatbot not initialized for health check
+2025-11-24 23:51:02,009 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:02] "[35m[1mGET /api/chatbot-health HTTP/1.1[0m" 500 -
+2025-11-24 23:51:23,398 - WARNING - Chatbot not initialized for health check
+2025-11-24 23:51:23,400 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:23] "[35m[1mGET /api/chatbot-health HTTP/1.1[0m" 500 -
+2025-11-24 23:51:23,507 - INFO - 127.0.0.1 - - [24/Nov/2025 23:51:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-24 23:51:37,717 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://192.168.1.4:5050
+2025-11-24 23:51:37,718 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-24 23:51:37,727 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:51:39,111 - WARNING -  * Debugger is active!
+2025-11-24 23:51:39,114 - INFO -  * Debugger PIN: 105-615-656
+2025-11-24 23:52:31,332 - INFO -  * Detected change in '/home/turtle_secure/Documents/codes/myvenv/lib/python3.13/site-packages/pandas/core/frame.py', reloading
+2025-11-24 23:52:32,638 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:52:35,812 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:52:45,295 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:54:22,242 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:54:28,543 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:54:32,116 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:55:33,601 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:56:00,376 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:56:10,318 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:57:08,108 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:57:15,503 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:57:20,562 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:57:25,300 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:57:31,075 - INFO -  * Restarting with watchdog (inotify)
+2025-11-24 23:58:31,007 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:00:25,332 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:00:40,706 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:00:48,741 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:01:10,970 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:01:20,476 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:01:30,881 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:02:03,588 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:02:20,089 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:02:24,233 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:02:52,318 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:03:00,324 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:03:06,796 - INFO -  * Restarting with watchdog (inotify)
+2025-11-25 00:03:14,665 - INFO -  * Restarting with watchdog (inotify)
